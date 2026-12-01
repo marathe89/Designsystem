@@ -1,0 +1,106 @@
+/* Button. Only --ds-* tokens: no raw colours or sizes (enforced by stylelint + lint:usage). */
+.ds-button {
+  /* Role tokens, overridden per variant below. */
+  --_base: var(--ds-component-button-primary);
+  --_hover-strong: var(--ds-component-button-primary-hover-01);
+  --_hover-soft: var(--ds-component-button-primary-hover-02);
+  --_disabled: var(--ds-component-button-primary-disbale);
+  --_focus: var(--ds-component-iconbutton-primary-focus);
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ds-density-control-gap);
+  min-height: var(--ds-density-control-height);
+  padding-inline: var(--ds-density-control-padding-inline);
+  border: var(--ds-component-button-border-width) solid transparent;
+  border-radius: var(--ds-radius-borderradiusbutton2);
+  font-family: var(--ds-font-family-font-2);
+  font-size: var(--ds-density-control-font-size);
+  font-weight: var(--ds-font-weight-semibold);
+  letter-spacing: var(--ds-font-letter-spacing-50);
+  line-height: var(--ds-font-line-height-300);
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+
+.ds-button[data-variant="secondary"] {
+  --_base: var(--ds-color-status-default-dark);
+  --_hover-strong: var(--ds-component-button-secondary-hover-01);
+  --_hover-soft: var(--ds-component-button-secondary-hover-02);
+  --_disabled: var(--ds-component-button-secondary-disable);
+  --_focus: var(--ds-component-iconbutton-secondary-focus);
+}
+
+.ds-button[data-variant="danger"] {
+  --_base: var(--ds-color-status-error-main);
+  --_hover-strong: var(--ds-component-button-danger-hover-01);
+  --_hover-soft: var(--ds-component-button-danger-hover-02);
+  --_disabled: var(--ds-component-button-danger-disable);
+  --_focus: var(--ds-component-iconbutton-danger-focus);
+}
+
+.ds-button[data-variant="info"] {
+  --_base: var(--ds-color-status-info-main);
+  --_hover-strong: var(--ds-component-button-info-hover-01);
+  --_hover-soft: var(--ds-component-button-info-hover-02);
+  --_disabled: var(--ds-component-button-info-disable);
+  --_focus: var(--ds-component-iconbutton-info-focus);
+}
+
+.ds-button[data-variant="positive"] {
+  --_base: var(--ds-color-status-success-main);
+  --_hover-strong: var(--ds-component-button-positive-hover-01);
+  --_hover-soft: var(--ds-component-button-positive-hover-02);
+  --_disabled: var(--ds-component-button-positive-disable);
+  --_focus: var(--ds-component-iconbutton-positive-focus);
+}
+
+/* Appearances */
+.ds-button[data-appearance="contained"] {
+  background-color: var(--_base);
+  color: var(--ds-color-text-on-color-primary);
+}
+
+.ds-button[data-appearance="contained"]:hover:not(:disabled) {
+  background-color: var(--_hover-strong);
+}
+
+.ds-button[data-appearance="outlined"] {
+  background-color: var(--ds-component-button-fill);
+  border-color: var(--_base);
+  color: var(--_base);
+}
+
+.ds-button[data-appearance="text"] {
+  background-color: transparent;
+  color: var(--_base);
+}
+
+.ds-button[data-appearance="outlined"]:hover:not(:disabled),
+.ds-button[data-appearance="text"]:hover:not(:disabled) {
+  background-color: var(--_hover-soft);
+}
+
+.ds-button:focus-visible {
+  outline: var(--ds-component-button-focus-width) solid var(--_focus);
+  outline-offset: var(--ds-component-button-border-width);
+}
+
+.ds-button:disabled {
+  cursor: not-allowed;
+}
+
+.ds-button[data-appearance="contained"]:disabled {
+  background-color: var(--_disabled);
+}
+
+.ds-button[data-appearance="outlined"]:disabled,
+.ds-button[data-appearance="text"]:disabled {
+  border-color: var(--_disabled);
+  color: var(--_disabled);
+}
+
+.ds-button__icon {
+  display: inline-flex;
+}

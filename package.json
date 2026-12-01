@@ -1,0 +1,50 @@
+{
+  "name": "@aderant-ds/agent-layer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The Aderant design system, rebuilt with tokens in code and an agent layer: DTCG tokens, React components, Storybook, and the rules and checks that keep coding agents on-system.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "scripts": {
+    "migrate:figma": "node scripts/figma-to-dtcg.mjs",
+    "tokens": "node scripts/build-tokens.mjs",
+    "audit": "node scripts/audit-tokens.mjs",
+    "audit:report": "node scripts/audit-tokens.mjs --report docs/audit-report.md",
+    "lint:css": "stylelint \"src/**/*.css\"",
+    "lint:usage": "node scripts/check-token-usage.mjs",
+    "lint": "npm run lint:css && npm run lint:usage",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "rename-token": "node scripts/codemods/rename-token.mjs",
+    "check": "npm run tokens && npm run audit && npm run lint && npm run typecheck && npm run test",
+    "storybook": "npm run tokens && storybook dev -p 6006",
+    "build-storybook": "npm run tokens && storybook build"
+  },
+  "dependencies": {
+    "@radix-ui/react-tabs": "^1.2.1"
+  },
+  "peerDependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@storybook/addon-a11y": "^10.6.9",
+    "@storybook/addon-docs": "^10.6.9",
+    "@storybook/addon-mcp": "^10.6.9",
+    "@storybook/react-vite": "^10.6.9",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "axe-core": "^4.14.1",
+    "jsdom": "^31.0.1",
+    "storybook": "^10.6.9",
+    "style-dictionary": "^5.8.0",
+    "stylelint": "^18.1.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}

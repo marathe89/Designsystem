@@ -1,0 +1,263 @@
+{
+  "space": {
+    "s0": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "collection": "spacing",
+          "variable": "s0"
+        }
+      }
+    },
+    "s1": {
+      "$type": "dimension",
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "collection": "spacing",
+          "variable": "s1"
+        }
+      }
+    },
+    "s2": {
+      "$type": "dimension",
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "collection": "spacing",
+          "variable": "s2"
+        }
+      }
+    },
+    "s3": {
+      "$type": "dimension",
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "collection": "spacing",
+          "variable": "s3"
+        }
+      }
+    },
+    "s4": {
+      "$type": "dimension",
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "collection": "spacing",
+          "variable": "s4"
+        }
+      }
+    },
+    "s5": {
+      "$type": "dimension",
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "collection": "spacing",
+          "variable": "s5"
+        }
+      }
+    },
+    "m3": {
+      "$type": "dimension",
+      "$value": {
+        "value": 40,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "collection": "spacing",
+          "variable": "m3"
+        }
+      }
+    }
+  },
+  "radius": {
+    "borderradius": {
+      "$type": "dimension",
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "collection": "shape",
+          "variable": "borderRadius"
+        }
+      }
+    },
+    "borderradiusbutton1": {
+      "$type": "dimension",
+      "$value": {
+        "value": 6,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "collection": "shape",
+          "variable": "borderRadiusButton1"
+        }
+      }
+    },
+    "borderradiusbutton2": {
+      "$type": "dimension",
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "collection": "shape",
+          "variable": "borderRadiusButton2"
+        }
+      }
+    },
+    "borderradiusbutton3": {
+      "$type": "dimension",
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "collection": "shape",
+          "variable": "borderRadiusButton3"
+        }
+      }
+    },
+    "borderradiusbutton5": {
+      "$type": "dimension",
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "collection": "shape",
+          "variable": "borderRadiusButton5"
+        }
+      }
+    },
+    "borderradiusbutton6": {
+      "$type": "dimension",
+      "$value": {
+        "value": 100,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "collection": "shape",
+          "variable": "borderRadiusButton6"
+        }
+      }
+    }
+  },
+  "elevation": {
+    "x-axis": {
+      "05": {
+        "$type": "dimension",
+        "$value": {
+          "value": 0,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Elevation",
+            "variable": "X-axis/05"
+          }
+        }
+      }
+    },
+    "y-axis": {
+      "10": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Elevation",
+            "variable": "Y-axis/10"
+          }
+        }
+      },
+      "08": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Elevation",
+            "variable": "Y-axis/08"
+          }
+        }
+      }
+    },
+    "blur": {
+      "03": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Elevation",
+            "variable": "Blur/03"
+          }
+        }
+      },
+      "04": {
+        "$type": "dimension",
+        "$value": {
+          "value": 80,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Elevation",
+            "variable": "Blur/04"
+          }
+        }
+      }
+    }
+  },
+  "breakpoint": {
+    "xs": {
+      "$type": "dimension",
+      "$value": {
+        "value": 444,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "collection": "breakpoints",
+          "variable": "xs"
+        }
+      }
+    }
+  }
+}

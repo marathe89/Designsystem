@@ -1,0 +1,382 @@
+{
+  "color": {
+    "aderant": {
+      "neutrals": {
+        "white": {
+          "$type": "color",
+          "$value": "#FFFFFF",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Neutrals/White"
+            }
+          }
+        },
+        "black": {
+          "$type": "color",
+          "$value": "#000000",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Neutrals/Black"
+            }
+          }
+        }
+      },
+      "grey": {
+        "50": {
+          "$type": "color",
+          "$value": "#F1F1F1",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Grey/50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#EEEEEE",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Grey/100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#E5E5E5",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Grey/200"
+            }
+          }
+        },
+        "300": {
+          "$type": "color",
+          "$value": "#D8D8D8",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Grey/300"
+            }
+          }
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#A8A8A8",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Grey/400"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#767676",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Grey/500"
+            }
+          }
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#525252",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Grey/600"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#333333",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Grey/700"
+            }
+          }
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#222222",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Grey/800"
+            }
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#121212",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Grey/900"
+            }
+          }
+        }
+      },
+      "red-1": {
+        "300": {
+          "$type": "color",
+          "$value": "#CC5A7A",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Red-1/300"
+            }
+          }
+        },
+        "400": {
+          "$type": "color",
+          "$value": "#C23960",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Red-1/400"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#B30838",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Red-1/500"
+            }
+          }
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#A30733",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Red-1/600"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#85152C",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Red-1/700"
+            }
+          }
+        },
+        "800": {
+          "$type": "color",
+          "$value": "#62041F",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Red-1/800"
+            }
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": "#4B0318",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Red-1/900"
+            }
+          }
+        }
+      },
+      "red-2": {
+        "50": {
+          "$type": "color",
+          "$value": "#FAE6E6",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Red-2/50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#EFB0B0",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Red-2/100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#E88A8A",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Red-2/200"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#CC0000",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Red-2/500"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#910000",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Red-2/700"
+            }
+          }
+        }
+      },
+      "blue-2": {
+        "50": {
+          "$type": "color",
+          "$value": "#E7F2FA",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Blue-2/50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#B6D5F0",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Blue-2/100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#92C1E8",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Blue-2/200"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#1379CE",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Blue-2/500"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#0D5692",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Blue-2/700"
+            }
+          }
+        }
+      },
+      "blue-6": {
+        "a100": {
+          "$type": "color",
+          "$value": "#3472AF",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Blue-6/A100"
+            }
+          }
+        }
+      },
+      "green-1": {
+        "50": {
+          "$type": "color",
+          "$value": "#E6F2E6",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Green-1/50"
+            }
+          }
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#B0D8B0",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Green-1/100"
+            }
+          }
+        },
+        "200": {
+          "$type": "color",
+          "$value": "#8AC58A",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Green-1/200"
+            }
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": "#008000",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Green-1/500"
+            }
+          }
+        },
+        "700": {
+          "$type": "color",
+          "$value": "#005B00",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Green-1/700"
+            }
+          }
+        }
+      },
+      "yellow-1": {
+        "500": {
+          "$type": "color",
+          "$value": "#FFA000",
+          "$extensions": {
+            "com.figma": {
+              "collection": "Aderant/colors",
+              "variable": "Yellow-1/500"
+            }
+          }
+        }
+      }
+    }
+  }
+}

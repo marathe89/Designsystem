@@ -1,0 +1,16 @@
+{
+  "$description": "Badge component tokens: one bg/fg pair per status, aliasing the semantic status tokens.",
+  "component": {
+    "badge": {
+      "default": { "bg": { "$type": "color", "$value": "{color.status.default.main}" }, "fg": { "$type": "color", "$value": "{color.status.default.contrast}" } },
+      "info": { "bg": { "$type": "color", "$value": "{color.status.info.main}" }, "fg": { "$type": "color", "$value": "{color.status.info.contrast}" } },
+      "success": { "bg": { "$type": "color", "$value": "{color.status.success.main}" }, "fg": { "$type": "color", "$value": "{color.status.success.contrast}" } },
+      "warning": { "bg": { "$type": "color", "$value": "{color.status.warning.main}" }, "fg": { "$type": "color", "$value": "{color.status.warning.contrast}" } },
+      "error": { "bg": { "$type": "color", "$value": "{color.status.error.main}" }, "fg": { "$type": "color", "$value": "{color.status.error.contrast}" } },
+      "radius": { "$type": "dimension", "$value": "{radius.borderradiusbutton5}" },
+      "font-size": { "$type": "dimension", "$value": "{font.size.50}" },
+      "padding-inline": { "$type": "dimension", "$value": "{space.s2}" },
+      "height": { "$type": "dimension", "$value": "{space.s5}" }
+    }
+  }
+}

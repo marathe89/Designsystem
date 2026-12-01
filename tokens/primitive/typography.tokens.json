@@ -1,0 +1,305 @@
+{
+  "font": {
+    "family": {
+      "font-1": {
+        "$type": "fontFamily",
+        "$value": "Poppins",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Font Family/Font 1"
+          }
+        }
+      },
+      "font-2": {
+        "$type": "fontFamily",
+        "$value": "Roboto",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Font Family/Font 2"
+          }
+        }
+      }
+    },
+    "size": {
+      "50": {
+        "$type": "dimension",
+        "$value": {
+          "value": 11,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Font Size/50"
+          }
+        }
+      },
+      "200": {
+        "$type": "dimension",
+        "$value": {
+          "value": 14,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Font Size/200"
+          }
+        }
+      },
+      "300": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Font Size/300"
+          }
+        }
+      },
+      "500": {
+        "$type": "dimension",
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Font Size/500"
+          }
+        }
+      },
+      "700": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Font Size/700"
+          }
+        }
+      },
+      "900": {
+        "$type": "dimension",
+        "$value": {
+          "value": 28,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Font Size/900"
+          }
+        }
+      },
+      "1100": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Font Size/1100"
+          }
+        }
+      },
+      "1500": {
+        "$type": "dimension",
+        "$value": {
+          "value": 40,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Font Size/1500"
+          }
+        }
+      }
+    },
+    "line-height": {
+      "100": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Line Height/100"
+          }
+        }
+      },
+      "300": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Line Height/300"
+          }
+        }
+      },
+      "400": {
+        "$type": "dimension",
+        "$value": {
+          "value": 28,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Line Height/400"
+          }
+        }
+      },
+      "600": {
+        "$type": "dimension",
+        "$value": {
+          "value": 36,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Line Height/600"
+          }
+        }
+      },
+      "700": {
+        "$type": "dimension",
+        "$value": {
+          "value": 40,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Line Height/700"
+          }
+        }
+      },
+      "800": {
+        "$type": "dimension",
+        "$value": {
+          "value": 44,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Line Height/800"
+          }
+        }
+      },
+      "1200": {
+        "$type": "dimension",
+        "$value": {
+          "value": 60,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Line Height/1200"
+          }
+        }
+      }
+    },
+    "weight": {
+      "regular": {
+        "$type": "fontWeight",
+        "$value": 400,
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Font Weight/Regular"
+          }
+        }
+      },
+      "medium": {
+        "$type": "fontWeight",
+        "$value": 500,
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Font Weight/Medium"
+          }
+        }
+      },
+      "semibold": {
+        "$type": "fontWeight",
+        "$value": 600,
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Font Weight/SemiBold"
+          }
+        }
+      },
+      "bold": {
+        "$type": "fontWeight",
+        "$value": 700,
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Font Weight/Bold"
+          }
+        }
+      },
+      "extrabold": {
+        "$type": "fontWeight",
+        "$value": 800,
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Font Weight/ExtraBold"
+          }
+        }
+      }
+    },
+    "letter-spacing": {
+      "50": {
+        "$type": "dimension",
+        "$value": {
+          "value": 0.2,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Letter Spacing/50"
+          }
+        }
+      },
+      "100": {
+        "$type": "dimension",
+        "$value": {
+          "value": 0.4,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "collection": "Typography",
+            "variable": "Letter Spacing/100"
+          }
+        }
+      }
+    }
+  }
+}

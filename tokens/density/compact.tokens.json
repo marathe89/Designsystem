@@ -1,0 +1,15 @@
+{
+  "$description": "Density mode: compact, for data-heavy screens. Same keys as comfortable; only values change.",
+  "density": {
+    "control": {
+      "height": { "$type": "dimension", "$value": { "value": 32, "unit": "px" } },
+      "padding-inline": { "$type": "dimension", "$value": "{space.s3}" },
+      "gap": { "$type": "dimension", "$value": "{space.s1}" },
+      "font-size": { "$type": "dimension", "$value": "{font.size.200}" }
+    },
+    "tab": {
+      "height": { "$type": "dimension", "$value": { "value": 32, "unit": "px" } },
+      "padding-inline": { "$type": "dimension", "$value": "{space.s3}" }
+    }
+  }
+}

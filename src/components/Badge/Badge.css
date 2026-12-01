@@ -1,0 +1,24 @@
+.ds-badge {
+  --_bg: var(--ds-component-badge-default-bg);
+  --_fg: var(--ds-component-badge-default-fg);
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--ds-component-badge-height);
+  min-width: var(--ds-component-badge-height);
+  padding-inline: var(--ds-component-badge-padding-inline);
+  border-radius: var(--ds-component-badge-radius);
+  background-color: var(--_bg);
+  color: var(--_fg);
+  font-family: var(--ds-font-family-font-2);
+  font-size: var(--ds-component-badge-font-size);
+  font-weight: var(--ds-font-weight-semibold);
+  line-height: var(--ds-font-line-height-100);
+  white-space: nowrap;
+}
+
+.ds-badge[data-status="info"] { --_bg: var(--ds-component-badge-info-bg); --_fg: var(--ds-component-badge-info-fg); }
+.ds-badge[data-status="success"] { --_bg: var(--ds-component-badge-success-bg); --_fg: var(--ds-component-badge-success-fg); }
+.ds-badge[data-status="warning"] { --_bg: var(--ds-component-badge-warning-bg); --_fg: var(--ds-component-badge-warning-fg); }
+.ds-badge[data-status="error"] { --_bg: var(--ds-component-badge-error-bg); --_fg: var(--ds-component-badge-error-fg); }

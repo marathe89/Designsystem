@@ -1,0 +1,134 @@
+{
+  "color": {
+    "legacy": {
+      "encora": {
+        "purple": {
+          "300": {
+            "$type": "color",
+            "$value": "#C893D2",
+            "$extensions": {
+              "com.figma": {
+                "collection": "encora/colors",
+                "variable": "Purple/300",
+                "foreign": true
+              }
+            }
+          }
+        },
+        "neutrals": {
+          "black": {
+            "$type": "color",
+            "$value": "#000000",
+            "$extensions": {
+              "com.figma": {
+                "collection": "encora/colors",
+                "variable": "Neutrals/Black",
+                "foreign": true
+              }
+            }
+          }
+        }
+      },
+      "material": {
+        "orange": {
+          "300": {
+            "$type": "color",
+            "$value": "#FFB74D",
+            "$extensions": {
+              "com.figma": {
+                "collection": "material/colors",
+                "variable": "orange/300",
+                "foreign": true
+              }
+            }
+          },
+          "400": {
+            "$type": "color",
+            "$value": "#FFA726",
+            "$extensions": {
+              "com.figma": {
+                "collection": "material/colors",
+                "variable": "orange/400",
+                "foreign": true
+              }
+            }
+          },
+          "700": {
+            "$type": "color",
+            "$value": "#F57C00",
+            "$extensions": {
+              "com.figma": {
+                "collection": "material/colors",
+                "variable": "orange/700",
+                "foreign": true
+              }
+            }
+          }
+        },
+        "red": {
+          "300": {
+            "$type": "color",
+            "$value": "#E57373",
+            "$extensions": {
+              "com.figma": {
+                "collection": "material/colors",
+                "variable": "red/300",
+                "foreign": true
+              }
+            }
+          }
+        },
+        "lightblue": {
+          "300": {
+            "$type": "color",
+            "$value": "#4FC3F7",
+            "$extensions": {
+              "com.figma": {
+                "collection": "material/colors",
+                "variable": "lightBlue/300",
+                "foreign": true
+              }
+            }
+          }
+        },
+        "green": {
+          "300": {
+            "$type": "color",
+            "$value": "#81C784",
+            "$extensions": {
+              "com.figma": {
+                "collection": "material/colors",
+                "variable": "green/300",
+                "foreign": true
+              }
+            }
+          }
+        },
+        "grey": {
+          "200": {
+            "$type": "color",
+            "$value": "#EEEEEE",
+            "$extensions": {
+              "com.figma": {
+                "collection": "material/colors",
+                "variable": "grey/200",
+                "foreign": true
+              }
+            }
+          },
+          "700": {
+            "$type": "color",
+            "$value": "#616161",
+            "$extensions": {
+              "com.figma": {
+                "collection": "material/colors",
+                "variable": "grey/700",
+                "foreign": true
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "color": {
+    "legacy": {
+      "mui": {
+        "text": {
+          "primary": {
+            "$type": "color",
+            "$value": "#FFFFFF",
+            "$extensions": {
+              "com.figma": {
+                "collection": "palette",
+                "variable": "text/primary",
+                "foreign": true
+              }
+            }
+          }
+        },
+        "background": {
+          "default": {
+            "$type": "color",
+            "$value": "#121212",
+            "$extensions": {
+              "com.figma": {
+                "collection": "palette",
+                "variable": "background/default",
+                "foreign": true
+              }
+            }
+          },
+          "paper-elevation-1": {
+            "$type": "color",
+            "$value": "#1E1E1E",
+            "$extensions": {
+              "com.figma": {
+                "collection": "palette",
+                "variable": "background/paper-elevation-1",
+                "foreign": true
+              }
+            }
+          }
+        },
+        "action": {
+          "hover": {
+            "$type": "color",
+            "$value": "#FFFFFF14",
+            "$extensions": {
+              "com.figma": {
+                "collection": "palette",
+                "variable": "action/hover",
+                "foreign": true
+              }
+            }
+          },
+          "active": {
+            "$type": "color",
+            "$value": "#FFFFFF8F",
+            "$extensions": {
+              "com.figma": {
+                "collection": "palette",
+                "variable": "action/active",
+                "foreign": true
+              }
+            }
+          },
+          "disabled": {
+            "$type": "color",
+            "$value": "#FFFFFF61",
+            "$extensions": {
+              "com.figma": {
+                "collection": "palette",
+                "variable": "action/disabled",
+                "foreign": true
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

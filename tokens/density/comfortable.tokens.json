@@ -1,0 +1,15 @@
+{
+  "$description": "Density mode: comfortable (default). New in the agent-layer version; Aderant's Figma file had no density mode.",
+  "density": {
+    "control": {
+      "height": { "$type": "dimension", "$value": { "value": 40, "unit": "px" } },
+      "padding-inline": { "$type": "dimension", "$value": "{space.s4}" },
+      "gap": { "$type": "dimension", "$value": "{space.s2}" },
+      "font-size": { "$type": "dimension", "$value": "{font.size.200}" }
+    },
+    "tab": {
+      "height": { "$type": "dimension", "$value": "{space.m3}" },
+      "padding-inline": { "$type": "dimension", "$value": "{space.s5}" }
+    }
+  }
+}

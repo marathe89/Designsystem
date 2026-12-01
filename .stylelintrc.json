@@ -1,0 +1,49 @@
+{
+  "$comment": "Component CSS may only style with --ds-* tokens. Raw colours, colour functions and hard-coded sizes fail the build, whether a person or an agent wrote them.",
+  "rules": {
+    "color-no-hex": [
+      true,
+      {
+        "message": "Raw hex colour. Use a --ds-* token (see build/tokens.manifest.json)."
+      }
+    ],
+    "color-named": [
+      "never",
+      {
+        "message": "Named colour. Use a --ds-* token."
+      }
+    ],
+    "function-disallowed-list": [
+      [
+        "rgb",
+        "rgba",
+        "hsl",
+        "hsla",
+        "oklch",
+        "lab",
+        "lch"
+      ],
+      {
+        "message": "Colour function. Use a --ds-* token."
+      }
+    ],
+    "declaration-property-unit-disallowed-list": [
+      {
+        "/^(padding|margin|inset|border|outline)(-[a-z-]+)?$|^(gap|row-gap|column-gap|font-size|line-height|letter-spacing|min-height|min-width|max-height|max-width|height|width|top|right|bottom|left)$/": [
+          "px",
+          "rem",
+          "em"
+        ]
+      },
+      {
+        "message": "Hard-coded size. Use a --ds-* space, size or density token."
+      }
+    ],
+    "custom-property-pattern": [
+      "^(_[a-z-]+|ds-[a-z0-9-]+)$",
+      {
+        "message": "Custom properties are --ds-* (tokens) or --_* (component-private)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "component": {
+    "icon": {
+      "primary": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/icon/primary"
+          }
+        }
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#FFFFFF99",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/icon/secondary"
+          }
+        }
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "#FFFFFF99",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/icon/tertiary"
+          }
+        }
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "#FFFFFFDE",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/icon/disabled"
+          }
+        }
+      },
+      "on-color": {
+        "$type": "color",
+        "$value": "#000000",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/icon/on-color"
+          }
+        }
+      }
+    },
+    "button": {
+      "primary": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/primary"
+          }
+        }
+      },
+      "primary-hover-01": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/primary-hover-01"
+          }
+        }
+      },
+      "primary-hover-02": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/primary-hover-02"
+          }
+        }
+      },
+      "primary-disbale": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/primary-disbale"
+          }
+        }
+      },
+      "fill": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/fill"
+          }
+        }
+      },
+      "secondary-hover-01": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/secondary-hover-01"
+          }
+        }
+      },
+      "secondary-hover-02": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/secondary-hover-02"
+          }
+        }
+      },
+      "secondary-disable": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/secondary-disable"
+          }
+        }
+      },
+      "danger-hover-01": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/danger-hover-01"
+          }
+        }
+      },
+      "danger-hover-02": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/danger-hover-02"
+          }
+        }
+      },
+      "danger-disable": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/danger-disable"
+          }
+        }
+      },
+      "info-hover-01": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/info-hover-01"
+          }
+        }
+      },
+      "info-hover-02": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/info-hover-02"
+          }
+        }
+      },
+      "info-disable": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/info-disable"
+          }
+        }
+      },
+      "positive-hover-01": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/positive-hover-01"
+          }
+        }
+      },
+      "positive-hover-02": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/positive-hover-02"
+          }
+        }
+      },
+      "positive-disable": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/positive-disable"
+          }
+        }
+      }
+    },
+    "iconbutton": {
+      "primary-focus": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/iconButton/primary-focus"
+          }
+        }
+      },
+      "secondary-focus": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/iconButton/secondary-focus"
+          }
+        }
+      },
+      "danger-focus": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/iconButton/danger-focus"
+          }
+        }
+      },
+      "info-focus": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/iconButton/info-focus"
+          }
+        }
+      },
+      "positive-focus": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/iconButton/positive-focus"
+          }
+        }
+      }
+    }
+  }
+}

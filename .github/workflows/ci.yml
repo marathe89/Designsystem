@@ -1,0 +1,29 @@
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build tokens
+        run: npm run tokens
+      - name: Token audit (fails on new issues)
+        run: npm run audit
+      - name: Lint (stylelint + token usage)
+        run: npm run lint
+      - name: Typecheck
+        run: npm run typecheck
+      - name: Unit and accessibility tests
+        run: npm run test
+      - name: Build Storybook
+        run: npx storybook build --quiet

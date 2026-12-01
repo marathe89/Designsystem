@@ -1,0 +1,16 @@
+{
+  "$description": "Tabs component tokens. Alias semantic tokens only, so they follow light/dark automatically.",
+  "component": {
+    "tabs": {
+      "label": { "$type": "color", "$value": "{color.text.secondary}" },
+      "label-selected": { "$type": "color", "$value": "{color.text.accent}" },
+      "label-disabled": { "$type": "color", "$value": "{color.text.disabled}" },
+      "indicator": { "$type": "color", "$value": "{color.secondary.main}" },
+      "hover-bg": { "$type": "color", "$value": "{color.secondary.states.selected}" },
+      "divider": { "$type": "color", "$value": "{color.common.divider}" },
+      "focus-ring": { "$type": "color", "$value": "{component.iconbutton.primary-focus}" },
+      "indicator-thickness": { "$type": "dimension", "$value": { "value": 2, "unit": "px" } },
+      "radius": { "$type": "dimension", "$value": "{radius.borderradiusbutton2}" }
+    }
+  }
+}

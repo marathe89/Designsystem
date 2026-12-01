@@ -1,0 +1,9 @@
+{
+  "$description": "Button tokens that were hard-coded in the Figma components (stroke and focus ring). Tokenised in the agent-layer version.",
+  "component": {
+    "button": {
+      "border-width": { "$type": "dimension", "$value": { "value": 1, "unit": "px" } },
+      "focus-width": { "$type": "dimension", "$value": { "value": 3, "unit": "px" } }
+    }
+  }
+}

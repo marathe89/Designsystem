@@ -1,0 +1,280 @@
+{
+  "component": {
+    "icon": {
+      "primary": {
+        "$type": "color",
+        "$value": "{color.secondary.main}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/icon/primary"
+          }
+        }
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.aderant.grey.700}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/icon/secondary"
+          }
+        }
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "#333333B2",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/icon/tertiary"
+          }
+        }
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "#33333380",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/icon/disabled"
+          }
+        }
+      },
+      "on-color": {
+        "$type": "color",
+        "$value": "{color.common.white}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/icon/on-color"
+          }
+        }
+      }
+    },
+    "button": {
+      "primary": {
+        "$type": "color",
+        "$value": "{color.aderant.blue-6.a100}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/primary"
+          }
+        }
+      },
+      "primary-hover-01": {
+        "$type": "color",
+        "$value": "{color.aderant.blue-2.700}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/primary-hover-01"
+          }
+        }
+      },
+      "primary-hover-02": {
+        "$type": "color",
+        "$value": "{color.aderant.blue-2.50}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/primary-hover-02"
+          }
+        }
+      },
+      "primary-disbale": {
+        "$type": "color",
+        "$value": "{color.aderant.blue-2.200}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/primary-disbale"
+          }
+        }
+      },
+      "fill": {
+        "$type": "color",
+        "$value": "{color.common.white}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/fill"
+          }
+        }
+      },
+      "secondary-hover-01": {
+        "$type": "color",
+        "$value": "{color.aderant.grey.900}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/secondary-hover-01"
+          }
+        }
+      },
+      "secondary-hover-02": {
+        "$type": "color",
+        "$value": "{color.aderant.grey.100}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/secondary-hover-02"
+          }
+        }
+      },
+      "secondary-disable": {
+        "$type": "color",
+        "$value": "{color.aderant.grey.400}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/secondary-disable"
+          }
+        }
+      },
+      "danger-hover-01": {
+        "$type": "color",
+        "$value": "{color.aderant.red-2.700}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/danger-hover-01"
+          }
+        }
+      },
+      "danger-hover-02": {
+        "$type": "color",
+        "$value": "{color.aderant.red-2.50}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/danger-hover-02"
+          }
+        }
+      },
+      "danger-disable": {
+        "$type": "color",
+        "$value": "{color.aderant.red-2.200}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/danger-disable"
+          }
+        }
+      },
+      "info-hover-01": {
+        "$type": "color",
+        "$value": "{color.aderant.blue-2.700}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/info-hover-01"
+          }
+        }
+      },
+      "info-hover-02": {
+        "$type": "color",
+        "$value": "{color.aderant.blue-2.50}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/info-hover-02"
+          }
+        }
+      },
+      "info-disable": {
+        "$type": "color",
+        "$value": "{color.aderant.blue-2.200}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/info-disable"
+          }
+        }
+      },
+      "positive-hover-01": {
+        "$type": "color",
+        "$value": "{color.aderant.green-1.700}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/positive-hover-01"
+          }
+        }
+      },
+      "positive-hover-02": {
+        "$type": "color",
+        "$value": "{color.aderant.green-1.50}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/positive-hover-02"
+          }
+        }
+      },
+      "positive-disable": {
+        "$type": "color",
+        "$value": "{color.aderant.green-1.200}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/button/positive-disable"
+          }
+        }
+      }
+    },
+    "iconbutton": {
+      "primary-focus": {
+        "$type": "color",
+        "$value": "{color.aderant.blue-2.100}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/iconButton/primary-focus"
+          }
+        }
+      },
+      "secondary-focus": {
+        "$type": "color",
+        "$value": "{color.aderant.grey.300}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/iconButton/secondary-focus"
+          }
+        }
+      },
+      "danger-focus": {
+        "$type": "color",
+        "$value": "{color.aderant.red-2.100}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/iconButton/danger-focus"
+          }
+        }
+      },
+      "info-focus": {
+        "$type": "color",
+        "$value": "{color.aderant.blue-2.100}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/iconButton/info-focus"
+          }
+        }
+      },
+      "positive-focus": {
+        "$type": "color",
+        "$value": "{color.aderant.green-1.100}",
+        "$extensions": {
+          "com.figma": {
+            "collection": "Color Tokens",
+            "variable": "components/iconButton/positive-focus"
+          }
+        }
+      }
+    }
+  }
+}
