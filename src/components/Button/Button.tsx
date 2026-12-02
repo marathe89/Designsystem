@@ -106,17 +106,15 @@ export function Button(props: ButtonProps) {
       onClick={handleClick}
       {...rest}
     >
-      <span className="ds-button__content">
-        {iconOnly ? (
-          <span className="ds-button__icon" aria-hidden="true">{children}</span>
-        ) : (
-          <>
-            {startIcon ? <span className="ds-button__icon" aria-hidden="true">{startIcon}</span> : null}
-            <span className="ds-button__label">{children}</span>
-            {endIcon ? <span className="ds-button__icon" aria-hidden="true">{endIcon}</span> : null}
-          </>
-        )}
-      </span>
+      {iconOnly ? (
+        <span className="ds-button__icon" aria-hidden="true">{children}</span>
+      ) : (
+        <>
+          {startIcon ? <span className="ds-button__icon" aria-hidden="true">{startIcon}</span> : null}
+          <span className="ds-button__label">{children}</span>
+          {endIcon ? <span className="ds-button__icon" aria-hidden="true">{endIcon}</span> : null}
+        </>
+      )}
       {loading ? (
         <>
           <span className="ds-button__spinner" aria-hidden="true" />

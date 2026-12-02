@@ -20,6 +20,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: var(--ds-density-control-gap);
   min-height: var(--_height);
   padding-inline: var(--_padding-inline);
   border: var(--ds-component-button-border-width) solid transparent;
@@ -110,13 +111,6 @@
   color: var(--_disabled);
 }
 
-.ds-button__content {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--ds-density-control-gap);
-}
-
 .ds-button__icon {
   display: inline-flex;
 }
@@ -190,7 +184,8 @@
   cursor: progress;
 }
 
-.ds-button[data-loading] .ds-button__content {
+.ds-button[data-loading] > .ds-button__icon,
+.ds-button[data-loading] > .ds-button__label {
   visibility: hidden;
 }
 

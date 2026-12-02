@@ -51,6 +51,13 @@ describe('Button: backward compatibility', () => {
     expect(btn).toHaveClass('ds-button');
   });
 
+  it('keeps the same inner markup as 0.1.0, so existing CSS selectors still match', () => {
+    render(<Button startIcon={<svg />}>Save</Button>);
+    expect(screen.getByRole('button', { name: 'Save' }).innerHTML).toBe(
+      '<span class="ds-button__icon" aria-hidden="true"><svg></svg></span><span class="ds-button__label">Save</span>',
+    );
+  });
+
   it('still passes through native attributes and custom class names', () => {
     render(<Button className="x" type="submit" name="save" form="f1">Save</Button>);
     const btn = screen.getByRole('button', { name: 'Save' });
