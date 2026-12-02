@@ -83,6 +83,7 @@ Figma library ──(Figma MCP export)──▶ legacy/figma-variables.json
 | Skill | [`.claude/skills/add-component`](.claude/skills/add-component/SKILL.md) | Step-by-step for adding a component the system's way |
 | Manifest | `build/tokens.manifest.json` | Agents look tokens up instead of guessing names |
 | MCP | [`.mcp.json`](.mcp.json) | Storybook MCP (component docs and stories) and Figma MCP |
+| Figma spec + drift check | [`spec/figma/`](spec/figma), [`scripts/check-figma-drift.mjs`](scripts/check-figma-drift.mjs) | Records each component's Figma variants and sizes; fails the build when code and design disagree |
 | Token audit | [`scripts/audit-tokens.mjs`](scripts/audit-tokens.mjs) | Broken aliases, dark placeholders, foreign palettes, duplicates, naming, WCAG contrast |
 | CSS lint | [`.stylelintrc.json`](.stylelintrc.json) | No hex, colour functions or hard-coded sizes in component CSS |
 | Usage check | [`scripts/check-token-usage.mjs`](scripts/check-token-usage.mjs) | Unknown tokens, palette colours used directly, deprecated tokens |
@@ -93,7 +94,7 @@ Figma library ──(Figma MCP export)──▶ legacy/figma-variables.json
 
 | Component | Built on | Notes |
 | --- | --- | --- |
-| Button | native `<button>` | 5 variants (primary, secondary, danger, info, positive) × 3 appearances, from the Aderant button tokens |
+| Button | native `<button>` | 5 colour roles × 3 appearances × 4 sizes, rectangular/rounded, icon-only, loading, full width. Matches all 320 Figma variants ([drift report](docs/drift-report.md)) |
 | Tabs | Radix Tabs | Line indicator, horizontal and vertical, badge slot with screen-reader wording |
 | Badge | `<span>` | 5 statuses from the Aderant status tokens; `srLabel` for counts |
 
@@ -115,10 +116,14 @@ npm run storybook    # http://localhost:6006 (MCP at /mcp). Use the toolbar for 
 | `npm run tokens` | Build CSS, JS and the agent manifest |
 | `npm run audit` | Token audit (exit 1 on new issues) |
 | `npm run audit:report` | Write `docs/audit-report.md` |
+| `npm run drift` | Figma drift check (components vs `spec/figma`) |
 | `npm run lint` | stylelint + token-usage check |
 | `npm run rename-token -- <old> <new>` | Safe token rename |
 
 ## Demo
+
+**AI across the component lifecycle** (Button, Figma to production, 7 steps): [docs/ai-lifecycle-demo.md](docs/ai-lifecycle-demo.md).
+The prompts and rules behind each step: [docs/ai-playbook.md](docs/ai-playbook.md).
 
 A 3-minute walkthrough of an agent adding a component, the build catching its mistake, and a safe rename:
 [docs/demo-script.md](docs/demo-script.md).

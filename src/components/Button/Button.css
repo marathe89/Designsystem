@@ -7,17 +7,27 @@
   --_disabled: var(--ds-component-button-primary-disbale);
   --_focus: var(--ds-component-iconbutton-primary-focus);
 
+  /* Size tokens. No data-size = the original density-driven button (decision "default-size" in spec/figma/button.json). */
+  --_height: var(--ds-density-control-height);
+  --_padding-inline: var(--ds-density-control-padding-inline);
+  --_font-size: var(--ds-density-control-font-size);
+  --_font-weight: var(--ds-font-weight-semibold);
+  --_radius: var(--ds-radius-borderradiusbutton2);
+  --_icon-size: var(--ds-component-button-size-small-icon-size);
+  --_icon-only-size: var(--ds-density-control-height);
+
+  position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: var(--ds-density-control-gap);
-  min-height: var(--ds-density-control-height);
-  padding-inline: var(--ds-density-control-padding-inline);
+  min-height: var(--_height);
+  padding-inline: var(--_padding-inline);
   border: var(--ds-component-button-border-width) solid transparent;
-  border-radius: var(--ds-radius-borderradiusbutton2);
+  border-radius: var(--_radius);
   font-family: var(--ds-font-family-font-2);
-  font-size: var(--ds-density-control-font-size);
-  font-weight: var(--ds-font-weight-semibold);
+  font-size: var(--_font-size);
+  font-weight: var(--_font-weight);
   letter-spacing: var(--ds-font-letter-spacing-50);
   line-height: var(--ds-font-line-height-300);
   cursor: pointer;
@@ -62,7 +72,7 @@
   color: var(--ds-color-text-on-color-primary);
 }
 
-.ds-button[data-appearance="contained"]:hover:not(:disabled) {
+.ds-button[data-appearance="contained"]:hover:not(:disabled, [data-loading]) {
   background-color: var(--_hover-strong);
 }
 
@@ -77,8 +87,8 @@
   color: var(--_base);
 }
 
-.ds-button[data-appearance="outlined"]:hover:not(:disabled),
-.ds-button[data-appearance="text"]:hover:not(:disabled) {
+.ds-button[data-appearance="outlined"]:hover:not(:disabled, [data-loading]),
+.ds-button[data-appearance="text"]:hover:not(:disabled, [data-loading]) {
   background-color: var(--_hover-soft);
 }
 
@@ -103,4 +113,98 @@
 
 .ds-button__icon {
   display: inline-flex;
+}
+
+.ds-button__icon > svg {
+  width: var(--_icon-size);
+  height: var(--_icon-size);
+}
+
+/* Sizes: Figma "Size" (component set 1:209454). Values in tokens/component/button-size.tokens.json. */
+.ds-button[data-size="large"] {
+  --_height: var(--ds-component-button-size-large-height);
+  --_padding-inline: var(--ds-component-button-size-large-padding-inline);
+  --_font-size: var(--ds-component-button-size-large-font-size);
+  --_font-weight: var(--ds-component-button-size-large-font-weight);
+  --_radius: var(--ds-component-button-size-large-radius);
+  --_icon-size: var(--ds-component-button-size-large-icon-size);
+  --_icon-only-size: var(--ds-component-button-size-large-icon-only-size);
+}
+
+.ds-button[data-size="medium"] {
+  --_height: var(--ds-component-button-size-medium-height);
+  --_padding-inline: var(--ds-component-button-size-medium-padding-inline);
+  --_font-size: var(--ds-component-button-size-medium-font-size);
+  --_font-weight: var(--ds-component-button-size-medium-font-weight);
+  --_radius: var(--ds-component-button-size-medium-radius);
+  --_icon-size: var(--ds-component-button-size-medium-icon-size);
+  --_icon-only-size: var(--ds-component-button-size-medium-icon-only-size);
+}
+
+.ds-button[data-size="small"] {
+  --_height: var(--ds-component-button-size-small-height);
+  --_padding-inline: var(--ds-component-button-size-small-padding-inline);
+  --_font-size: var(--ds-component-button-size-small-font-size);
+  --_font-weight: var(--ds-component-button-size-small-font-weight);
+  --_radius: var(--ds-component-button-size-small-radius);
+  --_icon-size: var(--ds-component-button-size-small-icon-size);
+  --_icon-only-size: var(--ds-component-button-size-small-icon-only-size);
+}
+
+.ds-button[data-size="xsmall"] {
+  --_height: var(--ds-component-button-size-xsmall-height);
+  --_padding-inline: var(--ds-component-button-size-xsmall-padding-inline);
+  --_font-size: var(--ds-component-button-size-xsmall-font-size);
+  --_font-weight: var(--ds-component-button-size-xsmall-font-weight);
+  --_radius: var(--ds-component-button-size-xsmall-radius);
+  --_icon-size: var(--ds-component-button-size-xsmall-icon-size);
+  --_icon-only-size: var(--ds-component-button-size-xsmall-icon-only-size);
+}
+
+/* Shapes: Figma "Shape". */
+.ds-button[data-shape="rounded"] {
+  border-radius: var(--ds-component-button-shape-rounded-radius);
+}
+
+.ds-button[data-icon-only] {
+  width: var(--_icon-only-size);
+  min-width: var(--_icon-only-size);
+  min-height: var(--_icon-only-size);
+  padding-inline: 0;
+  border-radius: var(--ds-component-button-shape-icon-only-radius);
+}
+
+/* Behaviour: Full Width. */
+.ds-button[data-full-width] {
+  width: 100%;
+}
+
+/* State: Loading. The label keeps its space so the button does not change size (decision "loading-height"). */
+.ds-button[data-loading] {
+  cursor: progress;
+}
+
+.ds-button[data-loading] > .ds-button__icon,
+.ds-button[data-loading] > .ds-button__label {
+  visibility: hidden;
+}
+
+.ds-button__spinner {
+  position: absolute;
+  inset: 0;
+  width: var(--_icon-size);
+  height: var(--_icon-size);
+  margin: auto;
+  border: var(--ds-component-button-spinner-width) solid currentcolor;
+  border-block-start-color: transparent;
+  border-radius: 50%;
+  animation: ds-button-spin 800ms linear infinite;
+}
+
+@keyframes ds-button-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ds-button__spinner { animation-duration: 2400ms; }
 }

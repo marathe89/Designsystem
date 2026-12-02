@@ -16,9 +16,11 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "rename-token": "node scripts/codemods/rename-token.mjs",
-    "check": "npm run tokens && npm run audit && npm run lint && npm run typecheck && npm run test",
+    "check": "npm run tokens && npm run audit && npm run drift && npm run lint && npm run typecheck && npm run test",
     "storybook": "npm run tokens && storybook dev -p 6006",
-    "build-storybook": "npm run tokens && storybook build"
+    "build-storybook": "npm run tokens && storybook build",
+    "drift": "node scripts/check-figma-drift.mjs",
+    "drift:report": "node scripts/check-figma-drift.mjs --report docs/drift-report.md"
   },
   "dependencies": {
     "@radix-ui/react-tabs": "^1.2.1"

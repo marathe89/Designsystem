@@ -20,6 +20,12 @@ enforces most of them.
 Components may use semantic, component and density tokens, and the `font`, `space` and `radius` scales.
 Components must NOT use palette colours (`color.aderant.*`, `color.legacy.*`) directly.
 
+## Figma specs
+- `spec/figma/<name>.json` is the design contract for a component: Figma properties, values, sizes and the node
+  each came from. `npm run drift` fails when the code no longer matches it.
+- Re-extract a spec with the Figma MCP server (`get_metadata`, `get_design_context`); never hand-edit values to make drift pass.
+- A deliberate difference goes in the spec's `decisions` with `status: "needs-designer"`. Only a person may set it to `accepted`.
+
 ## Writing component CSS
 - Style only with `var(--ds-*)`. No hex, rgb(), named colours, or px/rem sizes. stylelint fails the build.
 - Component-private custom properties use the `--_` prefix (e.g. `--_bg`), set from tokens.
@@ -43,6 +49,11 @@ Components must NOT use palette colours (`color.aderant.*`, `color.legacy.*`) di
 - To rename a token, use the codemod, never search-and-replace:
   `npm run rename-token -- <old.path> <new.path>`. It leaves a deprecated alias so nothing breaks.
 
+## Changing an existing component
+- Changes must be additive. A caller that passes none of the new props must get the same DOM and the same look.
+  Add a "backward compatibility" test that proves it before you change the implementation.
+- New props default to the old behaviour. Breaking changes need a deprecation path and a person's approval.
+
 ## Before you say you are done
-Run `npm run check` (tokens, audit, lint, typecheck, tests). All must pass. If the audit reports
+Run `npm run check` (tokens, audit, drift, lint, typecheck, tests). All must pass. If the audit reports
 NEW issues, fix them; do not add them to `tokens/audit-baseline.json`. Only a person may grow the baseline.

@@ -1,0 +1,148 @@
+{
+  "$description": "Button spec extracted from the Aderant Figma library. This is the design contract the code is checked against by `npm run drift`. Re-extract it with the Figma MCP server (get_metadata on the page, get_design_context on the listed nodes); do not edit values by hand.",
+  "component": "Button",
+  "source": {
+    "file": "https://www.figma.com/design/ypoLWW7LJCSD860ZiiTiLJ/Design-system",
+    "fileKey": "ypoLWW7LJCSD860ZiiTiLJ",
+    "page": "1:202527",
+    "componentSet": "1:209454",
+    "variantCount": 320,
+    "extractedVia": "Figma MCP: get_metadata (all 320 variants) + get_design_context (nodes listed per size)",
+    "extractedAt": "2026-12-02"
+  },
+  "properties": {
+    "Type": {
+      "codeProp": "appearance",
+      "codeType": "ButtonAppearance",
+      "values": {
+        "Filled": "contained",
+        "Outlined": "outlined",
+        "Text": "text"
+      }
+    },
+    "Size": {
+      "codeProp": "size",
+      "codeType": "ButtonSize",
+      "values": {
+        "Large": "large",
+        "Medium": "medium",
+        "Small": "small",
+        "XSmall": "xsmall"
+      }
+    },
+    "Shape": {
+      "codeProp": "shape",
+      "codeType": "ButtonShape",
+      "values": {
+        "Rectangular": "rectangular",
+        "Rounded": "rounded"
+      },
+      "booleans": {
+        "Squared": "iconOnly"
+      }
+    },
+    "Behaviour": {
+      "codeProp": "fullWidth",
+      "booleans": {
+        "Full Width": "fullWidth"
+      }
+    },
+    "State": {
+      "codeProp": null,
+      "booleans": {
+        "Disabled": "disabled",
+        "Loading": "loading"
+      },
+      "css": {
+        "Hovered": ":hover",
+        "Focused": ":focus-visible"
+      }
+    },
+    "Slots": {
+      "codeProp": null,
+      "booleans": {
+        "Start icon": "startIcon",
+        "End icon": "endIcon"
+      }
+    }
+  },
+  "sizes": {
+    "large": {
+      "node": "1:209455",
+      "evidence": "get_design_context",
+      "height": 44,
+      "paddingInline": 32,
+      "fontSize": 16,
+      "fontWeight": 800,
+      "radius": 12,
+      "iconSize": 24,
+      "iconOnlySize": 48
+    },
+    "medium": {
+      "node": "1:209770",
+      "evidence": "get_design_context (Loading) + frame geometry",
+      "height": 36,
+      "paddingInline": 24,
+      "fontSize": 16,
+      "fontWeight": 800,
+      "radius": 12,
+      "iconSize": 16,
+      "iconOnlySize": 40
+    },
+    "small": {
+      "node": "1:209822",
+      "evidence": "frame geometry only (MCP rate limit); confirm with a designer",
+      "height": 36,
+      "paddingInline": 16,
+      "fontSize": 14,
+      "fontWeight": 600,
+      "radius": 8,
+      "iconSize": 16,
+      "iconOnlySize": 36
+    },
+    "xsmall": {
+      "node": "1:210001",
+      "evidence": "get_design_context",
+      "height": 28,
+      "paddingInline": 12,
+      "fontSize": 14,
+      "fontWeight": 600,
+      "radius": 8,
+      "iconSize": 16,
+      "iconOnlySize": 28
+    }
+  },
+  "shapes": {
+    "rounded": {
+      "node": "1:209469",
+      "radius": 100
+    },
+    "iconOnly": {
+      "node": "1:209514",
+      "radius": 8
+    }
+  },
+  "decisions": [
+    {
+      "id": "loading-height",
+      "figma": "Loading variants are 4px taller than Enabled (Large 48 vs 44, Medium 40 vs 36), and the spinner replaces the label so the width shrinks.",
+      "code": "Loading keeps the button's size: the label stays in place (hidden) and the spinner sits on top. No layout shift.",
+      "status": "needs-designer",
+      "by": null
+    },
+    {
+      "id": "elevation",
+      "figma": "Filled variants carry Elevation/elv-130 (0 32 80, 16% black).",
+      "code": "Not applied. A shadow this large on every button reads as a card. Needs a designer decision before it ships.",
+      "status": "needs-designer",
+      "by": null
+    },
+    {
+      "id": "default-size",
+      "figma": "Every Figma variant has an explicit Size.",
+      "code": "When `size` is omitted the button keeps its existing density-driven size (40px comfortable, 32px compact), so current screens do not change. New code should pass a size.",
+      "status": "needs-designer",
+      "by": null
+    }
+  ]
+}
