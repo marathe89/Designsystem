@@ -1,0 +1,69 @@
+import { Meta, Title, Canvas, Controls, Stories } from '@storybook/addon-docs/blocks';
+import * as ButtonStories from './Button.stories';
+import { TokenTable, DecisionTable } from '../../../.storybook/blocks/TokenTable';
+import buttonCss from './Button.css?raw';
+import spec from '../../../spec/figma/button.json';
+
+<Meta of={ButtonStories} />
+
+<Title />
+
+The Aderant button, rebuilt on tokens. Figma source: [component set 1:209454](https://www.figma.com/design/ypoLWW7LJCSD860ZiiTiLJ/Design-system?node-id=1-209454), {spec.source.variantCount} variants.
+
+<Canvas of={ButtonStories.Playground} />
+<Controls of={ButtonStories.Playground} />
+
+## When to use
+
+- **One `contained` button per view** for the main action. Secondary actions are `outlined`; low-emphasis actions in dense areas are `text`.
+- **Medium** is the default size. **Large** is for a single page-level action (sign in, submit a form). **Small** and **XSmall** are for tables, toolbars and filter bars.
+- **Rounded** (pill) is for floating or marketing-style actions. Product screens use **Rectangular**.
+- **Full width** is for forms and narrow panels, never for page toolbars.
+
+## When not to use
+
+- To navigate to another page: use a link. A button does something; a link goes somewhere.
+- `danger` for anything that is not destructive. Pair destructive actions with a confirmation step.
+- Icon-only buttons for actions people do rarely. If the icon is not universally understood, show a label.
+
+## Mapping from Figma
+
+| Figma property | Figma values | Code |
+| --- | --- | --- |
+| Type | Filled, Outlined, Text | `appearance="contained" \| "outlined" \| "text"` |
+| Size | Large, Medium, Small, XSmall | `size="large" \| "medium" \| "small" \| "xsmall"` |
+| Shape | Rectangular, Rounded | `shape="rectangular" \| "rounded"` |
+| Shape | Squared | `iconOnly` (requires `aria-label`) |
+| Behaviour | Intrinsic, Full Width | `fullWidth` |
+| State | Hovered, Focused | CSS `:hover`, `:focus-visible` |
+| State | Disabled, Loading | `disabled`, `loading` |
+| Icon slots | Start icon, End icon | `startIcon`, `endIcon` |
+| (colour, set on instance) | primary … positive | `variant` |
+
+`npm run drift` checks this mapping, and every size and shape value, against [`spec/figma/button.json`](https://github.com/marathe89/designsystem/blob/main/spec/figma/button.json) on every pull request.
+
+## Examples
+
+<Stories includePrimary={false} />
+
+## Accessibility
+
+- A native `<button>`, `type="button"` by default so it never submits a form by accident.
+- **Icon-only** buttons must have `aria-label`. TypeScript rejects one without it; plain JavaScript callers get a console warning.
+- **Loading** keeps the button focusable (`aria-disabled`, not `disabled`) so keyboard users do not lose their place. It sets `aria-busy` and adds "loading" to the accessible name. Clicks are ignored.
+- Icons are decorative and hidden from assistive tech. The label says what happens.
+- The focus ring is a 3px outline in the variant's focus colour, shown for keyboard focus only (`:focus-visible`).
+- The spinner slows down, but does not stop, for people who prefer reduced motion: it still has to signal progress.
+- Contrast for each colour role is checked by the token audit (`npm run audit`), because jsdom cannot compute it in unit tests.
+
+## Tokens
+
+Generated from `Button.css` and the token manifest. Add a token to the CSS and it appears here.
+
+<TokenTable css={buttonCss} />
+
+## Differences from Figma
+
+Recorded in the spec. `accepted` differences are deliberate; `needs-designer` items are open questions.
+
+<DecisionTable decisions={spec.decisions} />

@@ -19,6 +19,8 @@ jobs:
         run: npm run tokens
       - name: Token audit (fails on new issues)
         run: npm run audit
+      - name: Figma drift (component vs spec/figma)
+        run: npm run drift
       - name: Lint (stylelint + token usage)
         run: npm run lint
       - name: Typecheck

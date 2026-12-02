@@ -1,0 +1,192 @@
+{
+  "$description": "Button sizes and shapes from the Figma component set 1:209454 (see spec/figma/button.json). Values with no matching Figma variable (heights, 24/32px padding, icon sizes) were hard-coded in Figma and are tokenised here.",
+  "component": {
+    "button": {
+      "size": {
+        "large": {
+          "$description": "Figma node 1:209455",
+          "height": {
+            "$type": "dimension",
+            "$value": {
+              "value": 44,
+              "unit": "px"
+            }
+          },
+          "padding-inline": {
+            "$type": "dimension",
+            "$value": {
+              "value": 32,
+              "unit": "px"
+            }
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{font.size.300}"
+          },
+          "font-weight": {
+            "$type": "fontWeight",
+            "$value": "{font.weight.extrabold}"
+          },
+          "radius": {
+            "$type": "dimension",
+            "$value": "{radius.borderradiusbutton3}"
+          },
+          "icon-size": {
+            "$type": "dimension",
+            "$value": {
+              "value": 24,
+              "unit": "px"
+            }
+          },
+          "icon-only-size": {
+            "$type": "dimension",
+            "$value": {
+              "value": 48,
+              "unit": "px"
+            }
+          }
+        },
+        "medium": {
+          "$description": "Figma node 1:209770",
+          "height": {
+            "$type": "dimension",
+            "$value": {
+              "value": 36,
+              "unit": "px"
+            }
+          },
+          "padding-inline": {
+            "$type": "dimension",
+            "$value": {
+              "value": 24,
+              "unit": "px"
+            }
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{font.size.300}"
+          },
+          "font-weight": {
+            "$type": "fontWeight",
+            "$value": "{font.weight.extrabold}"
+          },
+          "radius": {
+            "$type": "dimension",
+            "$value": "{radius.borderradiusbutton3}"
+          },
+          "icon-size": {
+            "$type": "dimension",
+            "$value": {
+              "value": 16,
+              "unit": "px"
+            }
+          },
+          "icon-only-size": {
+            "$type": "dimension",
+            "$value": {
+              "value": 40,
+              "unit": "px"
+            }
+          }
+        },
+        "small": {
+          "$description": "Figma node 1:209822",
+          "height": {
+            "$type": "dimension",
+            "$value": {
+              "value": 36,
+              "unit": "px"
+            }
+          },
+          "padding-inline": {
+            "$type": "dimension",
+            "$value": "{space.s4}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{font.size.200}"
+          },
+          "font-weight": {
+            "$type": "fontWeight",
+            "$value": "{font.weight.semibold}"
+          },
+          "radius": {
+            "$type": "dimension",
+            "$value": "{radius.borderradiusbutton2}"
+          },
+          "icon-size": {
+            "$type": "dimension",
+            "$value": {
+              "value": 16,
+              "unit": "px"
+            }
+          },
+          "icon-only-size": {
+            "$type": "dimension",
+            "$value": {
+              "value": 36,
+              "unit": "px"
+            }
+          }
+        },
+        "xsmall": {
+          "$description": "Figma node 1:210001",
+          "height": {
+            "$type": "dimension",
+            "$value": {
+              "value": 28,
+              "unit": "px"
+            }
+          },
+          "padding-inline": {
+            "$type": "dimension",
+            "$value": "{space.s3}"
+          },
+          "font-size": {
+            "$type": "dimension",
+            "$value": "{font.size.200}"
+          },
+          "font-weight": {
+            "$type": "fontWeight",
+            "$value": "{font.weight.semibold}"
+          },
+          "radius": {
+            "$type": "dimension",
+            "$value": "{radius.borderradiusbutton2}"
+          },
+          "icon-size": {
+            "$type": "dimension",
+            "$value": {
+              "value": 16,
+              "unit": "px"
+            }
+          },
+          "icon-only-size": {
+            "$type": "dimension",
+            "$value": {
+              "value": 28,
+              "unit": "px"
+            }
+          }
+        }
+      },
+      "shape": {
+        "rounded-radius": {
+          "$type": "dimension",
+          "$value": "{radius.borderradiusbutton6}"
+        },
+        "icon-only-radius": {
+          "$type": "dimension",
+          "$value": "{radius.borderradiusbutton2}"
+        }
+      },
+      "spinner-width": {
+        "$type": "dimension",
+        "$value": {
+          "value": 2,
+          "unit": "px"
+        }
+      }
+    }
+  }
+}
